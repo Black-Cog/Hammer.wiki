@@ -6,7 +6,7 @@ Welcome to the Hammer wiki!
 
 * Installing Python 32Bit (Important : 32 Bit is needed to launch mysqldb without problem !)
  
-* First you need to download Pip installer on the form of the python script : get-pip.py
+* Download Pip installer on the form of the python script : get-pip.py
 
 * Execute the downloaded script with python to install Pip.
 
